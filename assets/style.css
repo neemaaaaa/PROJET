@@ -1,0 +1,31 @@
+/* Style de l'application : quelques règles CSS, le reste vient du thème (.streamlit/config.toml). */
+
+/* Barre Streamlit du haut transparente, contenu un peu plus large que le défaut. */
+[data-testid="stHeader"] { background: transparent; }
+.block-container { max-width: 820px; padding-top: 2.5rem; }
+
+/* Bandeau bleu INPT (il défile avec la page, il ne recouvre rien). */
+.hero {
+    background: linear-gradient(135deg, #0063b9 0%, #0a4f94 100%);
+    color: white; border-radius: 16px; padding: 28px 32px; margin-bottom: 28px;
+    box-shadow: 0 8px 24px rgba(0, 99, 185, .18);
+}
+.hero-title { font-size: 28px; font-weight: 700; line-height: 1.2; }
+.hero-sub { font-size: 15px; opacity: .85; margin-top: 4px; }
+.hero-tags { margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+.hero-tags span {
+    background: rgba(255, 255, 255, .15); border-radius: 999px;
+    padding: 4px 12px; font-size: 13px;
+}
+
+/* Logo un peu plus grand dans la barre latérale. */
+[data-testid="stSidebarLogo"] { height: 3.2rem; max-width: 100%; }
+
+/* Question de l'utilisateur : fond bleu très clair. */
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+    background: #eef4fb; border-radius: 12px;
+}
+
+/* Avatars aux couleurs INPT. */
+[data-testid="stChatMessageAvatarUser"] { background: #9db8d9; }
+[data-testid="stChatMessageAvatarAssistant"] { background: #0063b9; }
