@@ -1,0 +1,9 @@
+# Runtime cloud : pas de modèle local, ni d'outils d'ingestion. Qdrant sert au mode local et aux tests.
+streamlit==1.50.0
+qdrant-client==1.20.1
+pinecone==11.0.0
+groq==0.31.0
+rank-bm25==0.2.2
+python-dotenv==1.1.1
+langfuse==5.3.0
+numpy==2.2.6

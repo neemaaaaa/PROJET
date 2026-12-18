@@ -1,0 +1,24 @@
+# Secrets : jamais dans Git (.env.example reste suivi comme modèle)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Environnements, index et caches générés
+.venv/
+.venv-*/
+.index/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Corpus privé : non redistribuable
+data/corpus/
+# Réponses enregistrées par l'éval : elles contiennent le texte des passages (= le corpus)
+eval/results/answers_*.jsonl
+
+# Divers
+*.zip
+.idea/
+.vscode/
